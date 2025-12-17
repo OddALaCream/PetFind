@@ -1,0 +1,2212 @@
+[
+  {
+    "_id": 1,
+    "fecha": "2025-04-21T11:55:00",
+    "cliente_id": 6,
+    "canal": "Tienda",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 6,
+        "cantidad": 3,
+        "precio_unitario_bs": 25.76
+      }
+    ],
+    "subtotal_bs": 77.28,
+    "descuento_bs": 0.0,
+    "total_bs": 77.28
+  },
+  {
+    "_id": 2,
+    "fecha": "2025-08-30T20:42:00",
+    "cliente_id": 8,
+    "canal": "Delivery",
+    "metodo_pago": "QR",
+    "items": [
+      {
+        "producto_id": 13,
+        "cantidad": 1,
+        "precio_unitario_bs": 5.87
+      }
+    ],
+    "subtotal_bs": 5.87,
+    "descuento_bs": 0.0,
+    "total_bs": 5.87
+  },
+  {
+    "_id": 3,
+    "fecha": "2025-05-25T11:52:00",
+    "cliente_id": 15,
+    "canal": "Delivery",
+    "metodo_pago": "Tarjeta",
+    "items": [
+      {
+        "producto_id": 8,
+        "cantidad": 2,
+        "precio_unitario_bs": 43.71
+      },
+      {
+        "producto_id": 1,
+        "cantidad": 4,
+        "precio_unitario_bs": 6.44
+      }
+    ],
+    "subtotal_bs": 113.18,
+    "descuento_bs": 0.0,
+    "total_bs": 113.18
+  },
+  {
+    "_id": 4,
+    "fecha": "2025-03-08T20:17:00",
+    "cliente_id": 12,
+    "canal": "Delivery",
+    "metodo_pago": "Tarjeta",
+    "items": [
+      {
+        "producto_id": 4,
+        "cantidad": 3,
+        "precio_unitario_bs": 21.08
+      }
+    ],
+    "subtotal_bs": 63.24,
+    "descuento_bs": 6.32,
+    "total_bs": 56.92
+  },
+  {
+    "_id": 5,
+    "fecha": "2025-02-20T09:38:00",
+    "cliente_id": 14,
+    "canal": "Delivery",
+    "metodo_pago": "Tarjeta",
+    "items": [
+      {
+        "producto_id": 20,
+        "cantidad": 2,
+        "precio_unitario_bs": 39.99
+      },
+      {
+        "producto_id": 17,
+        "cantidad": 3,
+        "precio_unitario_bs": 31.29
+      },
+      {
+        "producto_id": 4,
+        "cantidad": 1,
+        "precio_unitario_bs": 21.08
+      },
+      {
+        "producto_id": 13,
+        "cantidad": 4,
+        "precio_unitario_bs": 5.87
+      }
+    ],
+    "subtotal_bs": 218.41,
+    "descuento_bs": 32.76,
+    "total_bs": 185.65
+  },
+  {
+    "_id": 6,
+    "fecha": "2025-05-12T13:27:00",
+    "cliente_id": 3,
+    "canal": "Delivery",
+    "metodo_pago": "Tarjeta",
+    "items": [
+      {
+        "producto_id": 24,
+        "cantidad": 3,
+        "precio_unitario_bs": 13.92
+      }
+    ],
+    "subtotal_bs": 41.76,
+    "descuento_bs": 0.0,
+    "total_bs": 41.76
+  },
+  {
+    "_id": 7,
+    "fecha": "2025-08-29T13:25:00",
+    "cliente_id": 10,
+    "canal": "Tienda",
+    "metodo_pago": "QR",
+    "items": [
+      {
+        "producto_id": 22,
+        "cantidad": 2,
+        "precio_unitario_bs": 8.29
+      },
+      {
+        "producto_id": 13,
+        "cantidad": 3,
+        "precio_unitario_bs": 5.87
+      },
+      {
+        "producto_id": 24,
+        "cantidad": 4,
+        "precio_unitario_bs": 13.92
+      },
+      {
+        "producto_id": 29,
+        "cantidad": 1,
+        "precio_unitario_bs": 40.81
+      }
+    ],
+    "subtotal_bs": 130.68,
+    "descuento_bs": 0.0,
+    "total_bs": 130.68
+  },
+  {
+    "_id": 8,
+    "fecha": "2025-05-19T14:50:00",
+    "cliente_id": 19,
+    "canal": "Delivery",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 15,
+        "cantidad": 4,
+        "precio_unitario_bs": 20.26
+      },
+      {
+        "producto_id": 22,
+        "cantidad": 2,
+        "precio_unitario_bs": 8.29
+      },
+      {
+        "producto_id": 7,
+        "cantidad": 1,
+        "precio_unitario_bs": 39.79
+      },
+      {
+        "producto_id": 17,
+        "cantidad": 3,
+        "precio_unitario_bs": 31.29
+      }
+    ],
+    "subtotal_bs": 231.28,
+    "descuento_bs": 0.0,
+    "total_bs": 231.28
+  },
+  {
+    "_id": 9,
+    "fecha": "2025-07-22T09:52:00",
+    "cliente_id": 8,
+    "canal": "Delivery",
+    "metodo_pago": "QR",
+    "items": [
+      {
+        "producto_id": 5,
+        "cantidad": 1,
+        "precio_unitario_bs": 20.21
+      },
+      {
+        "producto_id": 1,
+        "cantidad": 2,
+        "precio_unitario_bs": 6.44
+      }
+    ],
+    "subtotal_bs": 33.09,
+    "descuento_bs": 0.0,
+    "total_bs": 33.09
+  },
+  {
+    "_id": 10,
+    "fecha": "2025-03-10T15:26:00",
+    "cliente_id": 19,
+    "canal": "Tienda",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 13,
+        "cantidad": 1,
+        "precio_unitario_bs": 5.87
+      },
+      {
+        "producto_id": 8,
+        "cantidad": 1,
+        "precio_unitario_bs": 43.71
+      },
+      {
+        "producto_id": 5,
+        "cantidad": 4,
+        "precio_unitario_bs": 20.21
+      },
+      {
+        "producto_id": 21,
+        "cantidad": 2,
+        "precio_unitario_bs": 31.22
+      }
+    ],
+    "subtotal_bs": 192.86,
+    "descuento_bs": 28.93,
+    "total_bs": 163.93
+  },
+  {
+    "_id": 11,
+    "fecha": "2025-10-24T15:03:00",
+    "cliente_id": 18,
+    "canal": "Tienda",
+    "metodo_pago": "Efectivo",
+    "items": [
+      {
+        "producto_id": 5,
+        "cantidad": 3,
+        "precio_unitario_bs": 20.21
+      },
+      {
+        "producto_id": 26,
+        "cantidad": 4,
+        "precio_unitario_bs": 34.26
+      },
+      {
+        "producto_id": 15,
+        "cantidad": 4,
+        "precio_unitario_bs": 20.26
+      },
+      {
+        "producto_id": 22,
+        "cantidad": 4,
+        "precio_unitario_bs": 8.29
+      }
+    ],
+    "subtotal_bs": 311.87,
+    "descuento_bs": 0.0,
+    "total_bs": 311.87
+  },
+  {
+    "_id": 12,
+    "fecha": "2025-10-02T15:16:00",
+    "cliente_id": 8,
+    "canal": "Delivery",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 9,
+        "cantidad": 1,
+        "precio_unitario_bs": 23.48
+      },
+      {
+        "producto_id": 15,
+        "cantidad": 3,
+        "precio_unitario_bs": 20.26
+      }
+    ],
+    "subtotal_bs": 84.26,
+    "descuento_bs": 8.43,
+    "total_bs": 75.83
+  },
+  {
+    "_id": 13,
+    "fecha": "2025-07-14T16:05:00",
+    "cliente_id": 5,
+    "canal": "Tienda",
+    "metodo_pago": "QR",
+    "items": [
+      {
+        "producto_id": 23,
+        "cantidad": 4,
+        "precio_unitario_bs": 28.6
+      },
+      {
+        "producto_id": 5,
+        "cantidad": 4,
+        "precio_unitario_bs": 20.21
+      },
+      {
+        "producto_id": 7,
+        "cantidad": 3,
+        "precio_unitario_bs": 39.79
+      },
+      {
+        "producto_id": 3,
+        "cantidad": 4,
+        "precio_unitario_bs": 37.01
+      }
+    ],
+    "subtotal_bs": 462.65,
+    "descuento_bs": 0.0,
+    "total_bs": 462.65
+  },
+  {
+    "_id": 14,
+    "fecha": "2025-05-17T14:24:00",
+    "cliente_id": 19,
+    "canal": "Tienda",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 1,
+        "cantidad": 4,
+        "precio_unitario_bs": 6.44
+      },
+      {
+        "producto_id": 12,
+        "cantidad": 4,
+        "precio_unitario_bs": 11.38
+      },
+      {
+        "producto_id": 10,
+        "cantidad": 2,
+        "precio_unitario_bs": 44.39
+      },
+      {
+        "producto_id": 25,
+        "cantidad": 4,
+        "precio_unitario_bs": 5.33
+      }
+    ],
+    "subtotal_bs": 181.38,
+    "descuento_bs": 18.14,
+    "total_bs": 163.24
+  },
+  {
+    "_id": 15,
+    "fecha": "2025-10-07T08:24:00",
+    "cliente_id": 11,
+    "canal": "Delivery",
+    "metodo_pago": "QR",
+    "items": [
+      {
+        "producto_id": 30,
+        "cantidad": 1,
+        "precio_unitario_bs": 31.18
+      },
+      {
+        "producto_id": 5,
+        "cantidad": 4,
+        "precio_unitario_bs": 20.21
+      },
+      {
+        "producto_id": 20,
+        "cantidad": 1,
+        "precio_unitario_bs": 39.99
+      },
+      {
+        "producto_id": 18,
+        "cantidad": 1,
+        "precio_unitario_bs": 22.47
+      }
+    ],
+    "subtotal_bs": 174.48,
+    "descuento_bs": 0.0,
+    "total_bs": 174.48
+  },
+  {
+    "_id": 16,
+    "fecha": "2025-04-11T15:11:00",
+    "cliente_id": 2,
+    "canal": "Delivery",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 7,
+        "cantidad": 3,
+        "precio_unitario_bs": 39.79
+      },
+      {
+        "producto_id": 15,
+        "cantidad": 4,
+        "precio_unitario_bs": 20.26
+      },
+      {
+        "producto_id": 11,
+        "cantidad": 3,
+        "precio_unitario_bs": 32.41
+      }
+    ],
+    "subtotal_bs": 297.64,
+    "descuento_bs": 0.0,
+    "total_bs": 297.64
+  },
+  {
+    "_id": 17,
+    "fecha": "2025-09-04T12:53:00",
+    "cliente_id": 3,
+    "canal": "Delivery",
+    "metodo_pago": "Efectivo",
+    "items": [
+      {
+        "producto_id": 2,
+        "cantidad": 1,
+        "precio_unitario_bs": 33.52
+      },
+      {
+        "producto_id": 12,
+        "cantidad": 1,
+        "precio_unitario_bs": 11.38
+      },
+      {
+        "producto_id": 8,
+        "cantidad": 2,
+        "precio_unitario_bs": 43.71
+      },
+      {
+        "producto_id": 21,
+        "cantidad": 2,
+        "precio_unitario_bs": 31.22
+      },
+      {
+        "producto_id": 3,
+        "cantidad": 1,
+        "precio_unitario_bs": 37.01
+      }
+    ],
+    "subtotal_bs": 231.77,
+    "descuento_bs": 0.0,
+    "total_bs": 231.77
+  },
+  {
+    "_id": 18,
+    "fecha": "2025-06-03T10:30:00",
+    "cliente_id": 4,
+    "canal": "Tienda",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 25,
+        "cantidad": 1,
+        "precio_unitario_bs": 5.33
+      },
+      {
+        "producto_id": 12,
+        "cantidad": 2,
+        "precio_unitario_bs": 11.38
+      },
+      {
+        "producto_id": 6,
+        "cantidad": 3,
+        "precio_unitario_bs": 25.76
+      }
+    ],
+    "subtotal_bs": 105.37,
+    "descuento_bs": 5.27,
+    "total_bs": 100.1
+  },
+  {
+    "_id": 19,
+    "fecha": "2025-07-10T17:43:00",
+    "cliente_id": 13,
+    "canal": "Delivery",
+    "metodo_pago": "QR",
+    "items": [
+      {
+        "producto_id": 19,
+        "cantidad": 2,
+        "precio_unitario_bs": 6.54
+      }
+    ],
+    "subtotal_bs": 13.08,
+    "descuento_bs": 1.31,
+    "total_bs": 11.77
+  },
+  {
+    "_id": 20,
+    "fecha": "2025-04-03T20:36:00",
+    "cliente_id": 2,
+    "canal": "Delivery",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 3,
+        "cantidad": 3,
+        "precio_unitario_bs": 37.01
+      },
+      {
+        "producto_id": 17,
+        "cantidad": 1,
+        "precio_unitario_bs": 31.29
+      },
+      {
+        "producto_id": 21,
+        "cantidad": 4,
+        "precio_unitario_bs": 31.22
+      }
+    ],
+    "subtotal_bs": 267.2,
+    "descuento_bs": 0.0,
+    "total_bs": 267.2
+  },
+  {
+    "_id": 21,
+    "fecha": "2025-03-27T14:23:00",
+    "cliente_id": 15,
+    "canal": "Tienda",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 24,
+        "cantidad": 3,
+        "precio_unitario_bs": 13.92
+      },
+      {
+        "producto_id": 17,
+        "cantidad": 4,
+        "precio_unitario_bs": 31.29
+      }
+    ],
+    "subtotal_bs": 166.92,
+    "descuento_bs": 0.0,
+    "total_bs": 166.92
+  },
+  {
+    "_id": 22,
+    "fecha": "2025-06-18T13:54:00",
+    "cliente_id": 8,
+    "canal": "Tienda",
+    "metodo_pago": "Tarjeta",
+    "items": [
+      {
+        "producto_id": 8,
+        "cantidad": 4,
+        "precio_unitario_bs": 43.71
+      },
+      {
+        "producto_id": 25,
+        "cantidad": 3,
+        "precio_unitario_bs": 5.33
+      },
+      {
+        "producto_id": 15,
+        "cantidad": 1,
+        "precio_unitario_bs": 20.26
+      },
+      {
+        "producto_id": 19,
+        "cantidad": 4,
+        "precio_unitario_bs": 6.54
+      }
+    ],
+    "subtotal_bs": 237.25,
+    "descuento_bs": 0.0,
+    "total_bs": 237.25
+  },
+  {
+    "_id": 23,
+    "fecha": "2025-05-05T15:13:00",
+    "cliente_id": 12,
+    "canal": "Delivery",
+    "metodo_pago": "Tarjeta",
+    "items": [
+      {
+        "producto_id": 29,
+        "cantidad": 3,
+        "precio_unitario_bs": 40.81
+      },
+      {
+        "producto_id": 20,
+        "cantidad": 1,
+        "precio_unitario_bs": 39.99
+      },
+      {
+        "producto_id": 23,
+        "cantidad": 2,
+        "precio_unitario_bs": 28.6
+      }
+    ],
+    "subtotal_bs": 219.62,
+    "descuento_bs": 32.94,
+    "total_bs": 186.68
+  },
+  {
+    "_id": 24,
+    "fecha": "2025-08-28T15:35:00",
+    "cliente_id": 8,
+    "canal": "Delivery",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 26,
+        "cantidad": 2,
+        "precio_unitario_bs": 34.26
+      },
+      {
+        "producto_id": 1,
+        "cantidad": 4,
+        "precio_unitario_bs": 6.44
+      },
+      {
+        "producto_id": 3,
+        "cantidad": 2,
+        "precio_unitario_bs": 37.01
+      },
+      {
+        "producto_id": 10,
+        "cantidad": 3,
+        "precio_unitario_bs": 44.39
+      }
+    ],
+    "subtotal_bs": 301.47,
+    "descuento_bs": 0.0,
+    "total_bs": 301.47
+  },
+  {
+    "_id": 25,
+    "fecha": "2025-08-08T15:35:00",
+    "cliente_id": 17,
+    "canal": "Delivery",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 11,
+        "cantidad": 3,
+        "precio_unitario_bs": 32.41
+      },
+      {
+        "producto_id": 12,
+        "cantidad": 3,
+        "precio_unitario_bs": 11.38
+      },
+      {
+        "producto_id": 23,
+        "cantidad": 2,
+        "precio_unitario_bs": 28.6
+      },
+      {
+        "producto_id": 15,
+        "cantidad": 1,
+        "precio_unitario_bs": 20.26
+      },
+      {
+        "producto_id": 9,
+        "cantidad": 2,
+        "precio_unitario_bs": 23.48
+      }
+    ],
+    "subtotal_bs": 255.79,
+    "descuento_bs": 0.0,
+    "total_bs": 255.79
+  },
+  {
+    "_id": 26,
+    "fecha": "2025-11-02T20:44:00",
+    "cliente_id": 6,
+    "canal": "Tienda",
+    "metodo_pago": "QR",
+    "items": [
+      {
+        "producto_id": 9,
+        "cantidad": 3,
+        "precio_unitario_bs": 23.48
+      },
+      {
+        "producto_id": 24,
+        "cantidad": 1,
+        "precio_unitario_bs": 13.92
+      },
+      {
+        "producto_id": 19,
+        "cantidad": 2,
+        "precio_unitario_bs": 6.54
+      },
+      {
+        "producto_id": 25,
+        "cantidad": 3,
+        "precio_unitario_bs": 5.33
+      }
+    ],
+    "subtotal_bs": 113.43,
+    "descuento_bs": 5.67,
+    "total_bs": 107.76
+  },
+  {
+    "_id": 27,
+    "fecha": "2025-07-05T08:45:00",
+    "cliente_id": 18,
+    "canal": "Tienda",
+    "metodo_pago": "Tarjeta",
+    "items": [
+      {
+        "producto_id": 2,
+        "cantidad": 3,
+        "precio_unitario_bs": 33.52
+      }
+    ],
+    "subtotal_bs": 100.56,
+    "descuento_bs": 0.0,
+    "total_bs": 100.56
+  },
+  {
+    "_id": 28,
+    "fecha": "2025-04-06T18:55:00",
+    "cliente_id": 16,
+    "canal": "Tienda",
+    "metodo_pago": "Efectivo",
+    "items": [
+      {
+        "producto_id": 10,
+        "cantidad": 1,
+        "precio_unitario_bs": 44.39
+      },
+      {
+        "producto_id": 16,
+        "cantidad": 3,
+        "precio_unitario_bs": 20.9
+      },
+      {
+        "producto_id": 15,
+        "cantidad": 4,
+        "precio_unitario_bs": 20.26
+      },
+      {
+        "producto_id": 11,
+        "cantidad": 1,
+        "precio_unitario_bs": 32.41
+      },
+      {
+        "producto_id": 6,
+        "cantidad": 1,
+        "precio_unitario_bs": 25.76
+      }
+    ],
+    "subtotal_bs": 246.3,
+    "descuento_bs": 0.0,
+    "total_bs": 246.3
+  },
+  {
+    "_id": 29,
+    "fecha": "2025-03-10T17:40:00",
+    "cliente_id": 2,
+    "canal": "Tienda",
+    "metodo_pago": "QR",
+    "items": [
+      {
+        "producto_id": 10,
+        "cantidad": 4,
+        "precio_unitario_bs": 44.39
+      },
+      {
+        "producto_id": 3,
+        "cantidad": 2,
+        "precio_unitario_bs": 37.01
+      },
+      {
+        "producto_id": 8,
+        "cantidad": 4,
+        "precio_unitario_bs": 43.71
+      },
+      {
+        "producto_id": 4,
+        "cantidad": 4,
+        "precio_unitario_bs": 21.08
+      },
+      {
+        "producto_id": 18,
+        "cantidad": 4,
+        "precio_unitario_bs": 22.47
+      }
+    ],
+    "subtotal_bs": 600.62,
+    "descuento_bs": 0.0,
+    "total_bs": 600.62
+  },
+  {
+    "_id": 30,
+    "fecha": "2025-09-08T12:36:00",
+    "cliente_id": 20,
+    "canal": "Tienda",
+    "metodo_pago": "Efectivo",
+    "items": [
+      {
+        "producto_id": 21,
+        "cantidad": 3,
+        "precio_unitario_bs": 31.22
+      },
+      {
+        "producto_id": 7,
+        "cantidad": 1,
+        "precio_unitario_bs": 39.79
+      }
+    ],
+    "subtotal_bs": 133.45,
+    "descuento_bs": 6.67,
+    "total_bs": 126.78
+  },
+  {
+    "_id": 31,
+    "fecha": "2025-11-10T09:10:00",
+    "cliente_id": 1,
+    "canal": "Delivery",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 16,
+        "cantidad": 3,
+        "precio_unitario_bs": 20.9
+      },
+      {
+        "producto_id": 10,
+        "cantidad": 4,
+        "precio_unitario_bs": 44.39
+      },
+      {
+        "producto_id": 2,
+        "cantidad": 1,
+        "precio_unitario_bs": 33.52
+      },
+      {
+        "producto_id": 8,
+        "cantidad": 2,
+        "precio_unitario_bs": 43.71
+      },
+      {
+        "producto_id": 23,
+        "cantidad": 3,
+        "precio_unitario_bs": 28.6
+      }
+    ],
+    "subtotal_bs": 447.0,
+    "descuento_bs": 0.0,
+    "total_bs": 447.0
+  },
+  {
+    "_id": 32,
+    "fecha": "2025-05-13T14:07:00",
+    "cliente_id": 18,
+    "canal": "Tienda",
+    "metodo_pago": "QR",
+    "items": [
+      {
+        "producto_id": 27,
+        "cantidad": 1,
+        "precio_unitario_bs": 6.62
+      },
+      {
+        "producto_id": 5,
+        "cantidad": 2,
+        "precio_unitario_bs": 20.21
+      },
+      {
+        "producto_id": 3,
+        "cantidad": 3,
+        "precio_unitario_bs": 37.01
+      }
+    ],
+    "subtotal_bs": 158.07,
+    "descuento_bs": 0.0,
+    "total_bs": 158.07
+  },
+  {
+    "_id": 33,
+    "fecha": "2025-06-28T15:07:00",
+    "cliente_id": 15,
+    "canal": "Delivery",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 17,
+        "cantidad": 4,
+        "precio_unitario_bs": 31.29
+      },
+      {
+        "producto_id": 18,
+        "cantidad": 1,
+        "precio_unitario_bs": 22.47
+      },
+      {
+        "producto_id": 16,
+        "cantidad": 1,
+        "precio_unitario_bs": 20.9
+      }
+    ],
+    "subtotal_bs": 168.53,
+    "descuento_bs": 0.0,
+    "total_bs": 168.53
+  },
+  {
+    "_id": 34,
+    "fecha": "2025-07-16T17:16:00",
+    "cliente_id": 1,
+    "canal": "Tienda",
+    "metodo_pago": "QR",
+    "items": [
+      {
+        "producto_id": 19,
+        "cantidad": 3,
+        "precio_unitario_bs": 6.54
+      },
+      {
+        "producto_id": 1,
+        "cantidad": 1,
+        "precio_unitario_bs": 6.44
+      },
+      {
+        "producto_id": 25,
+        "cantidad": 2,
+        "precio_unitario_bs": 5.33
+      },
+      {
+        "producto_id": 22,
+        "cantidad": 4,
+        "precio_unitario_bs": 8.29
+      },
+      {
+        "producto_id": 27,
+        "cantidad": 4,
+        "precio_unitario_bs": 6.62
+      }
+    ],
+    "subtotal_bs": 96.36,
+    "descuento_bs": 0.0,
+    "total_bs": 96.36
+  },
+  {
+    "_id": 35,
+    "fecha": "2025-05-04T17:27:00",
+    "cliente_id": 16,
+    "canal": "Tienda",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 14,
+        "cantidad": 1,
+        "precio_unitario_bs": 43.37
+      },
+      {
+        "producto_id": 11,
+        "cantidad": 2,
+        "precio_unitario_bs": 32.41
+      },
+      {
+        "producto_id": 22,
+        "cantidad": 3,
+        "precio_unitario_bs": 8.29
+      }
+    ],
+    "subtotal_bs": 133.06,
+    "descuento_bs": 0.0,
+    "total_bs": 133.06
+  },
+  {
+    "_id": 36,
+    "fecha": "2025-10-12T12:42:00",
+    "cliente_id": 13,
+    "canal": "Tienda",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 11,
+        "cantidad": 3,
+        "precio_unitario_bs": 32.41
+      }
+    ],
+    "subtotal_bs": 97.23,
+    "descuento_bs": 0.0,
+    "total_bs": 97.23
+  },
+  {
+    "_id": 37,
+    "fecha": "2025-08-26T16:52:00",
+    "cliente_id": 1,
+    "canal": "Delivery",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 7,
+        "cantidad": 3,
+        "precio_unitario_bs": 39.79
+      }
+    ],
+    "subtotal_bs": 119.37,
+    "descuento_bs": 0.0,
+    "total_bs": 119.37
+  },
+  {
+    "_id": 38,
+    "fecha": "2025-10-14T18:28:00",
+    "cliente_id": 2,
+    "canal": "Tienda",
+    "metodo_pago": "Tarjeta",
+    "items": [
+      {
+        "producto_id": 5,
+        "cantidad": 4,
+        "precio_unitario_bs": 20.21
+      },
+      {
+        "producto_id": 30,
+        "cantidad": 1,
+        "precio_unitario_bs": 31.18
+      },
+      {
+        "producto_id": 10,
+        "cantidad": 1,
+        "precio_unitario_bs": 44.39
+      },
+      {
+        "producto_id": 15,
+        "cantidad": 2,
+        "precio_unitario_bs": 20.26
+      },
+      {
+        "producto_id": 29,
+        "cantidad": 2,
+        "precio_unitario_bs": 40.81
+      }
+    ],
+    "subtotal_bs": 278.55,
+    "descuento_bs": 0.0,
+    "total_bs": 278.55
+  },
+  {
+    "_id": 39,
+    "fecha": "2025-02-08T16:26:00",
+    "cliente_id": 3,
+    "canal": "Tienda",
+    "metodo_pago": "Efectivo",
+    "items": [
+      {
+        "producto_id": 4,
+        "cantidad": 4,
+        "precio_unitario_bs": 21.08
+      },
+      {
+        "producto_id": 21,
+        "cantidad": 3,
+        "precio_unitario_bs": 31.22
+      },
+      {
+        "producto_id": 27,
+        "cantidad": 3,
+        "precio_unitario_bs": 6.62
+      },
+      {
+        "producto_id": 5,
+        "cantidad": 4,
+        "precio_unitario_bs": 20.21
+      }
+    ],
+    "subtotal_bs": 278.68,
+    "descuento_bs": 0.0,
+    "total_bs": 278.68
+  },
+  {
+    "_id": 40,
+    "fecha": "2025-09-30T11:29:00",
+    "cliente_id": 18,
+    "canal": "Tienda",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 30,
+        "cantidad": 2,
+        "precio_unitario_bs": 31.18
+      },
+      {
+        "producto_id": 20,
+        "cantidad": 1,
+        "precio_unitario_bs": 39.99
+      }
+    ],
+    "subtotal_bs": 102.35,
+    "descuento_bs": 0.0,
+    "total_bs": 102.35
+  },
+  {
+    "_id": 41,
+    "fecha": "2025-09-01T13:59:00",
+    "cliente_id": 17,
+    "canal": "Delivery",
+    "metodo_pago": "Efectivo",
+    "items": [
+      {
+        "producto_id": 24,
+        "cantidad": 4,
+        "precio_unitario_bs": 13.92
+      },
+      {
+        "producto_id": 10,
+        "cantidad": 2,
+        "precio_unitario_bs": 44.39
+      },
+      {
+        "producto_id": 27,
+        "cantidad": 4,
+        "precio_unitario_bs": 6.62
+      }
+    ],
+    "subtotal_bs": 170.94,
+    "descuento_bs": 0.0,
+    "total_bs": 170.94
+  },
+  {
+    "_id": 42,
+    "fecha": "2025-07-27T13:35:00",
+    "cliente_id": 18,
+    "canal": "Delivery",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 28,
+        "cantidad": 2,
+        "precio_unitario_bs": 27.67
+      },
+      {
+        "producto_id": 7,
+        "cantidad": 4,
+        "precio_unitario_bs": 39.79
+      },
+      {
+        "producto_id": 23,
+        "cantidad": 2,
+        "precio_unitario_bs": 28.6
+      }
+    ],
+    "subtotal_bs": 271.7,
+    "descuento_bs": 0.0,
+    "total_bs": 271.7
+  },
+  {
+    "_id": 43,
+    "fecha": "2025-08-30T08:20:00",
+    "cliente_id": 16,
+    "canal": "Delivery",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 16,
+        "cantidad": 2,
+        "precio_unitario_bs": 20.9
+      },
+      {
+        "producto_id": 2,
+        "cantidad": 3,
+        "precio_unitario_bs": 33.52
+      }
+    ],
+    "subtotal_bs": 142.36,
+    "descuento_bs": 0.0,
+    "total_bs": 142.36
+  },
+  {
+    "_id": 44,
+    "fecha": "2025-09-14T09:33:00",
+    "cliente_id": 15,
+    "canal": "Tienda",
+    "metodo_pago": "QR",
+    "items": [
+      {
+        "producto_id": 28,
+        "cantidad": 4,
+        "precio_unitario_bs": 27.67
+      },
+      {
+        "producto_id": 21,
+        "cantidad": 3,
+        "precio_unitario_bs": 31.22
+      },
+      {
+        "producto_id": 5,
+        "cantidad": 3,
+        "precio_unitario_bs": 20.21
+      },
+      {
+        "producto_id": 3,
+        "cantidad": 4,
+        "precio_unitario_bs": 37.01
+      }
+    ],
+    "subtotal_bs": 413.01,
+    "descuento_bs": 0.0,
+    "total_bs": 413.01
+  },
+  {
+    "_id": 45,
+    "fecha": "2025-07-19T18:54:00",
+    "cliente_id": 18,
+    "canal": "Delivery",
+    "metodo_pago": "Tarjeta",
+    "items": [
+      {
+        "producto_id": 28,
+        "cantidad": 1,
+        "precio_unitario_bs": 27.67
+      },
+      {
+        "producto_id": 18,
+        "cantidad": 2,
+        "precio_unitario_bs": 22.47
+      },
+      {
+        "producto_id": 2,
+        "cantidad": 3,
+        "precio_unitario_bs": 33.52
+      },
+      {
+        "producto_id": 20,
+        "cantidad": 2,
+        "precio_unitario_bs": 39.99
+      }
+    ],
+    "subtotal_bs": 253.15,
+    "descuento_bs": 0.0,
+    "total_bs": 253.15
+  },
+  {
+    "_id": 46,
+    "fecha": "2025-09-11T09:48:00",
+    "cliente_id": 4,
+    "canal": "Delivery",
+    "metodo_pago": "QR",
+    "items": [
+      {
+        "producto_id": 29,
+        "cantidad": 3,
+        "precio_unitario_bs": 40.81
+      },
+      {
+        "producto_id": 1,
+        "cantidad": 1,
+        "precio_unitario_bs": 6.44
+      },
+      {
+        "producto_id": 2,
+        "cantidad": 3,
+        "precio_unitario_bs": 33.52
+      }
+    ],
+    "subtotal_bs": 229.43,
+    "descuento_bs": 0.0,
+    "total_bs": 229.43
+  },
+  {
+    "_id": 47,
+    "fecha": "2025-09-09T10:15:00",
+    "cliente_id": 17,
+    "canal": "Delivery",
+    "metodo_pago": "QR",
+    "items": [
+      {
+        "producto_id": 6,
+        "cantidad": 4,
+        "precio_unitario_bs": 25.76
+      },
+      {
+        "producto_id": 3,
+        "cantidad": 2,
+        "precio_unitario_bs": 37.01
+      }
+    ],
+    "subtotal_bs": 177.06,
+    "descuento_bs": 0.0,
+    "total_bs": 177.06
+  },
+  {
+    "_id": 48,
+    "fecha": "2025-04-15T11:29:00",
+    "cliente_id": 9,
+    "canal": "Delivery",
+    "metodo_pago": "Tarjeta",
+    "items": [
+      {
+        "producto_id": 29,
+        "cantidad": 4,
+        "precio_unitario_bs": 40.81
+      }
+    ],
+    "subtotal_bs": 163.24,
+    "descuento_bs": 0.0,
+    "total_bs": 163.24
+  },
+  {
+    "_id": 49,
+    "fecha": "2025-11-07T10:04:00",
+    "cliente_id": 15,
+    "canal": "Delivery",
+    "metodo_pago": "Tarjeta",
+    "items": [
+      {
+        "producto_id": 23,
+        "cantidad": 3,
+        "precio_unitario_bs": 28.6
+      },
+      {
+        "producto_id": 9,
+        "cantidad": 2,
+        "precio_unitario_bs": 23.48
+      },
+      {
+        "producto_id": 15,
+        "cantidad": 4,
+        "precio_unitario_bs": 20.26
+      },
+      {
+        "producto_id": 28,
+        "cantidad": 4,
+        "precio_unitario_bs": 27.67
+      }
+    ],
+    "subtotal_bs": 324.48,
+    "descuento_bs": 32.45,
+    "total_bs": 292.03
+  },
+  {
+    "_id": 50,
+    "fecha": "2025-08-03T17:18:00",
+    "cliente_id": 10,
+    "canal": "Tienda",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 1,
+        "cantidad": 1,
+        "precio_unitario_bs": 6.44
+      },
+      {
+        "producto_id": 19,
+        "cantidad": 4,
+        "precio_unitario_bs": 6.54
+      },
+      {
+        "producto_id": 28,
+        "cantidad": 3,
+        "precio_unitario_bs": 27.67
+      }
+    ],
+    "subtotal_bs": 115.61,
+    "descuento_bs": 0.0,
+    "total_bs": 115.61
+  },
+  {
+    "_id": 51,
+    "fecha": "2025-05-29T17:51:00",
+    "cliente_id": 12,
+    "canal": "Tienda",
+    "metodo_pago": "QR",
+    "items": [
+      {
+        "producto_id": 9,
+        "cantidad": 2,
+        "precio_unitario_bs": 23.48
+      },
+      {
+        "producto_id": 22,
+        "cantidad": 1,
+        "precio_unitario_bs": 8.29
+      },
+      {
+        "producto_id": 25,
+        "cantidad": 1,
+        "precio_unitario_bs": 5.33
+      },
+      {
+        "producto_id": 24,
+        "cantidad": 3,
+        "precio_unitario_bs": 13.92
+      },
+      {
+        "producto_id": 27,
+        "cantidad": 4,
+        "precio_unitario_bs": 6.62
+      }
+    ],
+    "subtotal_bs": 128.82,
+    "descuento_bs": 12.88,
+    "total_bs": 115.94
+  },
+  {
+    "_id": 52,
+    "fecha": "2025-04-09T09:58:00",
+    "cliente_id": 10,
+    "canal": "Delivery",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 7,
+        "cantidad": 3,
+        "precio_unitario_bs": 39.79
+      },
+      {
+        "producto_id": 5,
+        "cantidad": 3,
+        "precio_unitario_bs": 20.21
+      }
+    ],
+    "subtotal_bs": 180.0,
+    "descuento_bs": 0.0,
+    "total_bs": 180.0
+  },
+  {
+    "_id": 53,
+    "fecha": "2025-06-12T15:51:00",
+    "cliente_id": 10,
+    "canal": "Delivery",
+    "metodo_pago": "Efectivo",
+    "items": [
+      {
+        "producto_id": 3,
+        "cantidad": 4,
+        "precio_unitario_bs": 37.01
+      },
+      {
+        "producto_id": 5,
+        "cantidad": 3,
+        "precio_unitario_bs": 20.21
+      },
+      {
+        "producto_id": 25,
+        "cantidad": 1,
+        "precio_unitario_bs": 5.33
+      },
+      {
+        "producto_id": 8,
+        "cantidad": 4,
+        "precio_unitario_bs": 43.71
+      }
+    ],
+    "subtotal_bs": 388.84,
+    "descuento_bs": 58.33,
+    "total_bs": 330.51
+  },
+  {
+    "_id": 54,
+    "fecha": "2025-04-05T15:23:00",
+    "cliente_id": 9,
+    "canal": "Delivery",
+    "metodo_pago": "Tarjeta",
+    "items": [
+      {
+        "producto_id": 22,
+        "cantidad": 2,
+        "precio_unitario_bs": 8.29
+      }
+    ],
+    "subtotal_bs": 16.58,
+    "descuento_bs": 0.0,
+    "total_bs": 16.58
+  },
+  {
+    "_id": 55,
+    "fecha": "2025-11-15T13:58:00",
+    "cliente_id": 20,
+    "canal": "Tienda",
+    "metodo_pago": "Efectivo",
+    "items": [
+      {
+        "producto_id": 30,
+        "cantidad": 4,
+        "precio_unitario_bs": 31.18
+      },
+      {
+        "producto_id": 23,
+        "cantidad": 1,
+        "precio_unitario_bs": 28.6
+      },
+      {
+        "producto_id": 10,
+        "cantidad": 2,
+        "precio_unitario_bs": 44.39
+      },
+      {
+        "producto_id": 21,
+        "cantidad": 1,
+        "precio_unitario_bs": 31.22
+      }
+    ],
+    "subtotal_bs": 273.32,
+    "descuento_bs": 0.0,
+    "total_bs": 273.32
+  },
+  {
+    "_id": 56,
+    "fecha": "2025-07-06T15:07:00",
+    "cliente_id": 4,
+    "canal": "Tienda",
+    "metodo_pago": "QR",
+    "items": [
+      {
+        "producto_id": 15,
+        "cantidad": 4,
+        "precio_unitario_bs": 20.26
+      },
+      {
+        "producto_id": 12,
+        "cantidad": 2,
+        "precio_unitario_bs": 11.38
+      },
+      {
+        "producto_id": 22,
+        "cantidad": 4,
+        "precio_unitario_bs": 8.29
+      },
+      {
+        "producto_id": 24,
+        "cantidad": 1,
+        "precio_unitario_bs": 13.92
+      }
+    ],
+    "subtotal_bs": 150.88,
+    "descuento_bs": 0.0,
+    "total_bs": 150.88
+  },
+  {
+    "_id": 57,
+    "fecha": "2025-08-28T12:02:00",
+    "cliente_id": 12,
+    "canal": "Tienda",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 8,
+        "cantidad": 3,
+        "precio_unitario_bs": 43.71
+      },
+      {
+        "producto_id": 28,
+        "cantidad": 3,
+        "precio_unitario_bs": 27.67
+      },
+      {
+        "producto_id": 12,
+        "cantidad": 1,
+        "precio_unitario_bs": 11.38
+      },
+      {
+        "producto_id": 4,
+        "cantidad": 4,
+        "precio_unitario_bs": 21.08
+      }
+    ],
+    "subtotal_bs": 309.84,
+    "descuento_bs": 0.0,
+    "total_bs": 309.84
+  },
+  {
+    "_id": 58,
+    "fecha": "2025-04-04T15:05:00",
+    "cliente_id": 7,
+    "canal": "Tienda",
+    "metodo_pago": "Efectivo",
+    "items": [
+      {
+        "producto_id": 8,
+        "cantidad": 2,
+        "precio_unitario_bs": 43.71
+      },
+      {
+        "producto_id": 5,
+        "cantidad": 1,
+        "precio_unitario_bs": 20.21
+      },
+      {
+        "producto_id": 26,
+        "cantidad": 2,
+        "precio_unitario_bs": 34.26
+      }
+    ],
+    "subtotal_bs": 176.15,
+    "descuento_bs": 0.0,
+    "total_bs": 176.15
+  },
+  {
+    "_id": 59,
+    "fecha": "2025-05-31T13:49:00",
+    "cliente_id": 5,
+    "canal": "Tienda",
+    "metodo_pago": "Tarjeta",
+    "items": [
+      {
+        "producto_id": 5,
+        "cantidad": 3,
+        "precio_unitario_bs": 20.21
+      },
+      {
+        "producto_id": 18,
+        "cantidad": 2,
+        "precio_unitario_bs": 22.47
+      }
+    ],
+    "subtotal_bs": 105.57,
+    "descuento_bs": 5.28,
+    "total_bs": 100.29
+  },
+  {
+    "_id": 60,
+    "fecha": "2025-04-09T08:22:00",
+    "cliente_id": 8,
+    "canal": "Delivery",
+    "metodo_pago": "Efectivo",
+    "items": [
+      {
+        "producto_id": 9,
+        "cantidad": 2,
+        "precio_unitario_bs": 23.48
+      },
+      {
+        "producto_id": 2,
+        "cantidad": 4,
+        "precio_unitario_bs": 33.52
+      }
+    ],
+    "subtotal_bs": 181.04,
+    "descuento_bs": 0.0,
+    "total_bs": 181.04
+  },
+  {
+    "_id": 61,
+    "fecha": "2025-03-05T15:28:00",
+    "cliente_id": 12,
+    "canal": "Tienda",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 8,
+        "cantidad": 3,
+        "precio_unitario_bs": 43.71
+      },
+      {
+        "producto_id": 20,
+        "cantidad": 4,
+        "precio_unitario_bs": 39.99
+      },
+      {
+        "producto_id": 2,
+        "cantidad": 1,
+        "precio_unitario_bs": 33.52
+      },
+      {
+        "producto_id": 24,
+        "cantidad": 1,
+        "precio_unitario_bs": 13.92
+      },
+      {
+        "producto_id": 26,
+        "cantidad": 4,
+        "precio_unitario_bs": 34.26
+      }
+    ],
+    "subtotal_bs": 475.57,
+    "descuento_bs": 0.0,
+    "total_bs": 475.57
+  },
+  {
+    "_id": 62,
+    "fecha": "2025-09-07T18:06:00",
+    "cliente_id": 16,
+    "canal": "Delivery",
+    "metodo_pago": "Efectivo",
+    "items": [
+      {
+        "producto_id": 11,
+        "cantidad": 2,
+        "precio_unitario_bs": 32.41
+      }
+    ],
+    "subtotal_bs": 64.82,
+    "descuento_bs": 6.48,
+    "total_bs": 58.34
+  },
+  {
+    "_id": 63,
+    "fecha": "2025-11-08T19:20:00",
+    "cliente_id": 13,
+    "canal": "Delivery",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 20,
+        "cantidad": 1,
+        "precio_unitario_bs": 39.99
+      },
+      {
+        "producto_id": 14,
+        "cantidad": 2,
+        "precio_unitario_bs": 43.37
+      },
+      {
+        "producto_id": 4,
+        "cantidad": 4,
+        "precio_unitario_bs": 21.08
+      },
+      {
+        "producto_id": 26,
+        "cantidad": 4,
+        "precio_unitario_bs": 34.26
+      },
+      {
+        "producto_id": 23,
+        "cantidad": 2,
+        "precio_unitario_bs": 28.6
+      }
+    ],
+    "subtotal_bs": 405.29,
+    "descuento_bs": 0.0,
+    "total_bs": 405.29
+  },
+  {
+    "_id": 64,
+    "fecha": "2025-09-21T14:26:00",
+    "cliente_id": 4,
+    "canal": "Delivery",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 22,
+        "cantidad": 2,
+        "precio_unitario_bs": 8.29
+      },
+      {
+        "producto_id": 9,
+        "cantidad": 4,
+        "precio_unitario_bs": 23.48
+      },
+      {
+        "producto_id": 12,
+        "cantidad": 1,
+        "precio_unitario_bs": 11.38
+      }
+    ],
+    "subtotal_bs": 121.88,
+    "descuento_bs": 6.09,
+    "total_bs": 115.79
+  },
+  {
+    "_id": 65,
+    "fecha": "2025-03-20T14:06:00",
+    "cliente_id": 12,
+    "canal": "Tienda",
+    "metodo_pago": "Efectivo",
+    "items": [
+      {
+        "producto_id": 18,
+        "cantidad": 3,
+        "precio_unitario_bs": 22.47
+      },
+      {
+        "producto_id": 11,
+        "cantidad": 4,
+        "precio_unitario_bs": 32.41
+      },
+      {
+        "producto_id": 22,
+        "cantidad": 1,
+        "precio_unitario_bs": 8.29
+      },
+      {
+        "producto_id": 4,
+        "cantidad": 3,
+        "precio_unitario_bs": 21.08
+      },
+      {
+        "producto_id": 14,
+        "cantidad": 3,
+        "precio_unitario_bs": 43.37
+      }
+    ],
+    "subtotal_bs": 398.69,
+    "descuento_bs": 0.0,
+    "total_bs": 398.69
+  },
+  {
+    "_id": 66,
+    "fecha": "2025-10-18T11:09:00",
+    "cliente_id": 16,
+    "canal": "Tienda",
+    "metodo_pago": "Efectivo",
+    "items": [
+      {
+        "producto_id": 28,
+        "cantidad": 1,
+        "precio_unitario_bs": 27.67
+      },
+      {
+        "producto_id": 18,
+        "cantidad": 3,
+        "precio_unitario_bs": 22.47
+      },
+      {
+        "producto_id": 12,
+        "cantidad": 2,
+        "precio_unitario_bs": 11.38
+      }
+    ],
+    "subtotal_bs": 117.84,
+    "descuento_bs": 0.0,
+    "total_bs": 117.84
+  },
+  {
+    "_id": 67,
+    "fecha": "2025-11-15T20:52:00",
+    "cliente_id": 20,
+    "canal": "Tienda",
+    "metodo_pago": "Tarjeta",
+    "items": [
+      {
+        "producto_id": 6,
+        "cantidad": 3,
+        "precio_unitario_bs": 25.76
+      }
+    ],
+    "subtotal_bs": 77.28,
+    "descuento_bs": 0.0,
+    "total_bs": 77.28
+  },
+  {
+    "_id": 68,
+    "fecha": "2025-07-09T13:22:00",
+    "cliente_id": 1,
+    "canal": "Tienda",
+    "metodo_pago": "QR",
+    "items": [
+      {
+        "producto_id": 22,
+        "cantidad": 1,
+        "precio_unitario_bs": 8.29
+      },
+      {
+        "producto_id": 13,
+        "cantidad": 1,
+        "precio_unitario_bs": 5.87
+      },
+      {
+        "producto_id": 3,
+        "cantidad": 2,
+        "precio_unitario_bs": 37.01
+      },
+      {
+        "producto_id": 5,
+        "cantidad": 4,
+        "precio_unitario_bs": 20.21
+      },
+      {
+        "producto_id": 24,
+        "cantidad": 4,
+        "precio_unitario_bs": 13.92
+      }
+    ],
+    "subtotal_bs": 224.7,
+    "descuento_bs": 0.0,
+    "total_bs": 224.7
+  },
+  {
+    "_id": 69,
+    "fecha": "2025-04-22T13:19:00",
+    "cliente_id": 11,
+    "canal": "Tienda",
+    "metodo_pago": "Efectivo",
+    "items": [
+      {
+        "producto_id": 6,
+        "cantidad": 1,
+        "precio_unitario_bs": 25.76
+      },
+      {
+        "producto_id": 25,
+        "cantidad": 1,
+        "precio_unitario_bs": 5.33
+      }
+    ],
+    "subtotal_bs": 31.09,
+    "descuento_bs": 0.0,
+    "total_bs": 31.09
+  },
+  {
+    "_id": 70,
+    "fecha": "2025-09-06T15:38:00",
+    "cliente_id": 15,
+    "canal": "Delivery",
+    "metodo_pago": "Tarjeta",
+    "items": [
+      {
+        "producto_id": 25,
+        "cantidad": 1,
+        "precio_unitario_bs": 5.33
+      },
+      {
+        "producto_id": 17,
+        "cantidad": 3,
+        "precio_unitario_bs": 31.29
+      }
+    ],
+    "subtotal_bs": 99.2,
+    "descuento_bs": 0.0,
+    "total_bs": 99.2
+  },
+  {
+    "_id": 71,
+    "fecha": "2025-06-26T18:43:00",
+    "cliente_id": 19,
+    "canal": "Delivery",
+    "metodo_pago": "Tarjeta",
+    "items": [
+      {
+        "producto_id": 8,
+        "cantidad": 4,
+        "precio_unitario_bs": 43.71
+      }
+    ],
+    "subtotal_bs": 174.84,
+    "descuento_bs": 0.0,
+    "total_bs": 174.84
+  },
+  {
+    "_id": 72,
+    "fecha": "2025-03-01T08:13:00",
+    "cliente_id": 10,
+    "canal": "Tienda",
+    "metodo_pago": "QR",
+    "items": [
+      {
+        "producto_id": 10,
+        "cantidad": 1,
+        "precio_unitario_bs": 44.39
+      },
+      {
+        "producto_id": 11,
+        "cantidad": 4,
+        "precio_unitario_bs": 32.41
+      },
+      {
+        "producto_id": 4,
+        "cantidad": 4,
+        "precio_unitario_bs": 21.08
+      }
+    ],
+    "subtotal_bs": 258.35,
+    "descuento_bs": 25.83,
+    "total_bs": 232.52
+  },
+  {
+    "_id": 73,
+    "fecha": "2025-10-31T19:14:00",
+    "cliente_id": 17,
+    "canal": "Delivery",
+    "metodo_pago": "Efectivo",
+    "items": [
+      {
+        "producto_id": 28,
+        "cantidad": 1,
+        "precio_unitario_bs": 27.67
+      },
+      {
+        "producto_id": 24,
+        "cantidad": 4,
+        "precio_unitario_bs": 13.92
+      },
+      {
+        "producto_id": 2,
+        "cantidad": 1,
+        "precio_unitario_bs": 33.52
+      },
+      {
+        "producto_id": 14,
+        "cantidad": 3,
+        "precio_unitario_bs": 43.37
+      }
+    ],
+    "subtotal_bs": 246.98,
+    "descuento_bs": 0.0,
+    "total_bs": 246.98
+  },
+  {
+    "_id": 74,
+    "fecha": "2025-08-27T19:40:00",
+    "cliente_id": 14,
+    "canal": "Delivery",
+    "metodo_pago": "Efectivo",
+    "items": [
+      {
+        "producto_id": 1,
+        "cantidad": 4,
+        "precio_unitario_bs": 6.44
+      },
+      {
+        "producto_id": 11,
+        "cantidad": 3,
+        "precio_unitario_bs": 32.41
+      },
+      {
+        "producto_id": 6,
+        "cantidad": 1,
+        "precio_unitario_bs": 25.76
+      },
+      {
+        "producto_id": 26,
+        "cantidad": 4,
+        "precio_unitario_bs": 34.26
+      }
+    ],
+    "subtotal_bs": 285.79,
+    "descuento_bs": 0.0,
+    "total_bs": 285.79
+  },
+  {
+    "_id": 75,
+    "fecha": "2025-06-05T14:37:00",
+    "cliente_id": 13,
+    "canal": "Tienda",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 24,
+        "cantidad": 3,
+        "precio_unitario_bs": 13.92
+      },
+      {
+        "producto_id": 11,
+        "cantidad": 2,
+        "precio_unitario_bs": 32.41
+      },
+      {
+        "producto_id": 8,
+        "cantidad": 1,
+        "precio_unitario_bs": 43.71
+      }
+    ],
+    "subtotal_bs": 150.29,
+    "descuento_bs": 0.0,
+    "total_bs": 150.29
+  },
+  {
+    "_id": 76,
+    "fecha": "2025-03-31T16:32:00",
+    "cliente_id": 7,
+    "canal": "Delivery",
+    "metodo_pago": "Tarjeta",
+    "items": [
+      {
+        "producto_id": 8,
+        "cantidad": 2,
+        "precio_unitario_bs": 43.71
+      },
+      {
+        "producto_id": 4,
+        "cantidad": 3,
+        "precio_unitario_bs": 21.08
+      }
+    ],
+    "subtotal_bs": 150.66,
+    "descuento_bs": 22.6,
+    "total_bs": 128.06
+  },
+  {
+    "_id": 77,
+    "fecha": "2025-04-20T20:48:00",
+    "cliente_id": 3,
+    "canal": "Tienda",
+    "metodo_pago": "Transferencia",
+    "items": [
+      {
+        "producto_id": 25,
+        "cantidad": 3,
+        "precio_unitario_bs": 5.33
+      },
+      {
+        "producto_id": 19,
+        "cantidad": 3,
+        "precio_unitario_bs": 6.54
+      },
+      {
+        "producto_id": 15,
+        "cantidad": 2,
+        "precio_unitario_bs": 20.26
+      },
+      {
+        "producto_id": 22,
+        "cantidad": 4,
+        "precio_unitario_bs": 8.29
+      }
+    ],
+    "subtotal_bs": 109.29,
+    "descuento_bs": 10.93,
+    "total_bs": 98.36
+  },
+  {
+    "_id": 78,
+    "fecha": "2025-07-06T20:17:00",
+    "cliente_id": 19,
+    "canal": "Tienda",
+    "metodo_pago": "Tarjeta",
+    "items": [
+      {
+        "producto_id": 3,
+        "cantidad": 3,
+        "precio_unitario_bs": 37.01
+      },
+      {
+        "producto_id": 10,
+        "cantidad": 1,
+        "precio_unitario_bs": 44.39
+      },
+      {
+        "producto_id": 15,
+        "cantidad": 1,
+        "precio_unitario_bs": 20.26
+      },
+      {
+        "producto_id": 2,
+        "cantidad": 4,
+        "precio_unitario_bs": 33.52
+      },
+      {
+        "producto_id": 12,
+        "cantidad": 4,
+        "precio_unitario_bs": 11.38
+      }
+    ],
+    "subtotal_bs": 355.28,
+    "descuento_bs": 0.0,
+    "total_bs": 355.28
+  },
+  {
+    "_id": 79,
+    "fecha": "2025-02-22T15:58:00",
+    "cliente_id": 19,
+    "canal": "Tienda",
+    "metodo_pago": "Tarjeta",
+    "items": [
+      {
+        "producto_id": 16,
+        "cantidad": 1,
+        "precio_unitario_bs": 20.9
+      },
+      {
+        "producto_id": 17,
+        "cantidad": 3,
+        "precio_unitario_bs": 31.29
+      },
+      {
+        "producto_id": 5,
+        "cantidad": 1,
+        "precio_unitario_bs": 20.21
+      },
+      {
+        "producto_id": 2,
+        "cantidad": 2,
+        "precio_unitario_bs": 33.52
+      },
+      {
+        "producto_id": 15,
+        "cantidad": 1,
+        "precio_unitario_bs": 20.26
+      }
+    ],
+    "subtotal_bs": 222.28,
+    "descuento_bs": 22.23,
+    "total_bs": 200.05
+  },
+  {
+    "_id": 80,
+    "fecha": "2025-09-13T16:33:00",
+    "cliente_id": 20,
+    "canal": "Tienda",
+    "metodo_pago": "Tarjeta",
+    "items": [
+      {
+        "producto_id": 30,
+        "cantidad": 4,
+        "precio_unitario_bs": 31.18
+      },
+      {
+        "producto_id": 10,
+        "cantidad": 3,
+        "precio_unitario_bs": 44.39
+      },
+      {
+        "producto_id": 13,
+        "cantidad": 1,
+        "precio_unitario_bs": 5.87
+      }
+    ],
+    "subtotal_bs": 263.76,
+    "descuento_bs": 0.0,
+    "total_bs": 263.76
+  }
+]
